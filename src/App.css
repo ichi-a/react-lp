@@ -1,0 +1,96 @@
+/* ボタンコンポーネント化使いまわせるように
+カードに画像 */
+
+html * {
+  box-sizing: border-box;
+}
+body {
+  background: #ebebeb;
+  color: #333;
+  display: block;
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+}
+.header {
+background: linear-gradient(135deg, #d9d9d9, #cfd1d5);
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.hero {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #4f7cff, #7aa5ff);
+  color: white;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.hero-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: orange;
+  color: white;
+  font-weight: 700;
+}
+.hero-btn:hover {
+  scale: 0.95;
+  background-color: rgb(230, 149, 0);
+}
+.hero-btn:active {
+  scale: 1.02;
+}
+.feature-list {
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* 最小値と最大値を指定している。親要素の幅に応じて均等に 小さくしても220pxになるまでは均等に並ぶ*/
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+  background-color: #fff;
+}
+.feature-item {
+  position: relative;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  text-align: center;
+  color: #f0f0f0;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin: 40px auto 0;
+  background-color: #f0f0f0;
+  font-size: 14px;
+  width: 100%;
+  max-width: 900px;
+}
+.featureBtn {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  height: 11px;
+  background-color: #0d2456;
+  border-radius: 50%;
+  border: none;
+}
+.featureBtn:hover {
+  scale: 1.2;
+  background-color: #183f93;
+}
+.contents {
+  max-width: 900px;
+  height: 300px;
+  padding-top: 100px;
+  background: linear-gradient(135deg, #30437d, #5f719a);
+  margin: 0 auto;
+  color: #ebebeb;
+  text-align: center;
+}
